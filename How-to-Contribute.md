@@ -67,7 +67,7 @@ Requirements to run examples:
 - Create `.env` file in root directory and add:
 - NEUROSITY_DEVICE_ID=**deviceId**
 - NEUROSITY_EMAIL=**email**
-- NEUROSITY_PASSOWRD=**password**
+- NEUROSITY_PASSWORD=**password**
 
 #### Browser
 
